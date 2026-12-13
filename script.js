@@ -32,10 +32,10 @@ themeButton.addEventListener("click", function (){
     document.body.classList.toggle("dark-mode");
 
     if (document.body.classList.contains("dark-mode")) {
-        themeButton.textContent = "☀️";
+        themeButton.innerHTML = '<img src="images/sun.svg" alt="sun">';
     }
     else {
-        themeButton.textContent = "🌙";
+        themeButton.innerHTML = '<img src="images/moon.svg" alt="moon">';
     }
 });
 
@@ -54,7 +54,7 @@ calculateButton.addEventListener("click", function (){
         fuelInput.value === "" ||
         distanceInput.value === ""
     ) {
-        showToast("Заповність усі поля!");
+        showToast("Заповніть усі поля!");
         return;
     }
 
@@ -66,7 +66,7 @@ calculateButton.addEventListener("click", function (){
     const result = document.getElementById("result");
 
     if (fuelUsed > fuel) {
-        showToast("☹️ У баку недостатьно пального для цієї поїздки.");
+        showToast("☹️ У баку недостатньо пального для цієї поїздки.");
         return;
     }
 
@@ -98,4 +98,59 @@ function (){
     fuelInput.value = "";
     distanceInput.value = "";
     result.textContent = "";
+});
+
+// Сніжинки
+
+document.addEventListener("DOMContentLoaded", () => {
+    const container = document.getElementById("snowflakes");
+    if (!container) return;
+
+    const isMobile = window.innerWidth <= 480;
+    const count = isMobile ? 22 : 45; // менше сніжинок на телефонах
+    const symbols = ["❄", "•", "❅"];
+
+    for (let i = 0; i < count; i++) {
+        const flake = document.createElement("span");
+        flake.className = "snowflake";
+        flake.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+
+        const size = isMobile
+            ? 10 + Math.random() * 8
+            : 12 + Math.random() * 14;
+        const left = Math.random() * 100; // відсотки по ширині екрана
+        const duration = 7 + Math.random() * 8; // 7-15 секунд на падіння
+        const delay = -(Math.random() * duration); // сніг йде одразу при завантаженні
+        const sway = (Math.random() * 40 - 20).toFixed(1) + "px";
+
+        flake.style.left = `${left}%`;
+        flake.style.fontSize = `${size}px`;
+        flake.style.animationDuration = `${duration}s`;
+        flake.style.animationDelay = `${delay}s`;
+        flake.style.setProperty("--sway", sway);
+
+        container.appendChild(flake);
+    }
+});
+
+// Вимикач снігу
+
+const snowButton = document.getElementById("snow-toggle");
+const snowContainer = document.getElementById("snowflakes");
+
+function setSnow(on) {
+    snowContainer.style.display = on ? "" : "none";
+    snowButton.style.opacity = on ? "1" : "0.4";
+    snowButton.title = on ? "Вимкнути сніг" : "Увімкнути сніг";
+    snowButton.setAttribute("aria-label", snowButton.title);
+    try { localStorage.setItem("snow", on ? "on" : "off"); } catch (e) {}
+}
+
+let snowOn = true;
+try { snowOn = localStorage.getItem("snow") !== "off"; } catch (e) {}
+setSnow(snowOn);
+
+snowButton.addEventListener("click", () => {
+    snowOn = !snowOn;
+    setSnow(snowOn);
 });

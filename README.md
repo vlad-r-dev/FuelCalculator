@@ -1,7 +1,7 @@
 ## Preview
 
-![Light Theme](screenshots/Light_Theme_V1_5)
-![Dark Theme](screenshots/Dark_Theme_V1_5)
+![Light Theme](screenshots/Light_Theme_V1_5.png)
+![Dark Theme](screenshots/Dark_Theme_V1_5.png)
 
 # ⛽Fuel Calculator
 

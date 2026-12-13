@@ -1,7 +1,7 @@
 ## Preview
 
-![Fuel Calculator](images/version_1_3.png)
-![Dark Theme](images/Dark_mode_1_3.png)
+![Light Theme](screenshots/Light_Theme_V1_5.png)
+![Dark Theme](screenshots/Dark_Theme_V1_5.png)
 
 # ⛽Fuel Calculator
 
@@ -23,6 +23,31 @@ A simple website that helps drivers calculate fuel consumption for a trip.
 - Ukrainian
 
 ## Changelog
+
+# ❄️ Fuel Consumption - Winter Update ❄️
+### Version [1.5] (13 December 2026)
+
+---
+
+### ✨ What's new
+
+- 🎄 **Winter theme** - the whole site got a cozy winter look.
+- ❄️ **Falling snowflakes** - a gentle snow animation across the page.
+- 🔘 **Snow switch** - don't like the snow? Turn it off with one tap.
+- 🌙 **New theme-switch icons** - fresh look for the light/dark toggle.
+
+### 🛠 Improvements
+
+- CSS refactoring (variables, cleanup).
+- The website now displays neatly on tablet screens.
+
+### 🐞 Fixes
+
+- Bugs fixed.
+
+---
+Happy holidays and safe roads! 🚗⛽
+
 
 ### Version [1.4] (18 September 2026)
 **Added:**

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ua">
+<html lang="uk">
 <head>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-9Q0XJ66E81"></script>
@@ -24,10 +24,12 @@
     <meta name="description" content="Простий калькулятор витрати пального | Розрахуйте середню витрату бензину або дизеля на 100 км, та отримайте корисні поради для економії палива.">
 </head>
 <body>
-    <button id="theme-toggle">🌙</button>
+    <div id="snowflakes" aria-hidden="true"></div>
+    <button id="theme-toggle"><img src="images/moon.svg" alt="Місяць" class="theme"></button>
+    <button id="snow-toggle" title="Вимкнути сніг" aria-label="Вимкнути сніг"><img src="images/snowflake.png" alt="Сніжинка" width="22" height="22"></button>
     <header>
         <div class="name">
-            <h1>Розхід Пального</h1>
+            <h1>Витрата Пального</h1>
         </div>
 
         <button id="burger-btn">
@@ -49,7 +51,7 @@
 
     <div class="marquee">
         <div class="marquee-text">
-            ⛽ Швидкий розрахунок витрати пального • Порада дня • Точні алгоритми • Плануйте поїздки легко • 💡
+            ❄️ ⛽ Швидкий розрахунок витрати пального • Порада дня • Точні алгоритми • Плануйте поїздки легко • 💡 ❄️
         </div>
     </div>
 
@@ -63,7 +65,7 @@
 
             <div class="content">
                 <div class="input">
-                    <label>⛽ Розхід палива л/100км</label>
+                    <label>⛽ Витрата палива л/100км</label>
                     <input type="number" id="consumption" placeholder="Наприклад: 7.5">
                     <label>🛢️ Кількість літрів у баці</label>
                     <input type="number" id="fuel" placeholder="Наприклад: 40">
@@ -90,7 +92,7 @@
                 Independent team &copy; 2026 Всі права захищені. Створено розробником
                 <a href="https://github.com/vlad-r-dev" target="_blank" rel="noopener noreferrer" class="github-link" >vlad-r-dev</a>
             </p>
-            <span class="version">v1.4</span>
+            <span class="version">v1.5</span>
         </div>
     </footer>
 

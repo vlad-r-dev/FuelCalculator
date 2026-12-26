@@ -61,11 +61,11 @@
 
             <div class="content">
                 <div class="input">
-                    <label>⛽ Витрата палива л/100км</label>
+                    <label for="consumption">⛽ Витрата палива л/100км</label>
                     <input type="number" id="consumption" placeholder="Наприклад: 7.5">
-                    <label>🛢️ Кількість літрів у баці</label>
+                    <label for="fuel">🛢️ Кількість літрів у баці</label>
                     <input type="number" id="fuel" placeholder="Наприклад: 40">
-                    <label>🛣️ Відстань, яку треба проїхати (км)</label>
+                    <label for="distance">🛣️ Відстань, яку треба проїхати (км)</label>
                     <input type="number" id="distance" placeholder="Наприклад: 350">
                 </div>
                 <div class="buttons">
@@ -73,7 +73,7 @@
                     <button type="reset" id="reset">Очистити</button>
                 </div>
 
-                <div class="output">
+                <div class="output" hidden>
                     <label>📊 Результат:</label>
                     <p id="result"></p>
                 </div>

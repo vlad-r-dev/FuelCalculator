@@ -11,6 +11,7 @@ const modal = document.getElementById("carModal");
 const closeBtn = document.getElementById("closeModal");
 const sidebarMenu = document.getElementById("sidebarMenu");
 const closes = document.getElementById("close");
+const output = document.querySelector(".output");
 
 themeButton.addEventListener("click", function (){
     document.body.classList.toggle("dark-mode");
@@ -59,6 +60,8 @@ calculateButton.addEventListener("click", function (){
         return;
     }
 
+    output.hidden = false; 
+    
 // Анімація витрати палива
     function animateResult(targetValue) {
         let current = 0;
@@ -81,6 +84,7 @@ function (){
     consumptionInput.value = "";
     fuelInput.value = "";
     distanceInput.value = "";
+    output.hidden = true;
     result.textContent = "";
 });
 

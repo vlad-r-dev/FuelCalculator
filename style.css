@@ -149,8 +149,8 @@ header {
 main {
     display: flex;
     justify-content: center;
-    align-items: center;
-    min-height: 100vh;
+    align-items: flex-start;
+    /* min-height: 100vh; */
     color: var(--text-main);
 }
 
@@ -162,7 +162,7 @@ main {
     position: relative;
     width: 100%;
     max-width: 1200px;
-    margin: 15px auto 30px auto;
+    margin: 80px auto 105px auto;
     padding: 0 20px;
 }
 

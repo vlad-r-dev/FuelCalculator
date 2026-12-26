@@ -111,13 +111,6 @@ header {
     justify-content: center;
 }
 
-#burger-btn {
-    position: absolute; 
-    left: 30px;
-    border-radius: 5px;
-    cursor: pointer;
-}
-
 #sidebarMenu {
     display: none;
     position: fixed;

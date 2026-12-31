@@ -555,6 +555,7 @@ input[type="number"] {
         width:100%;
         max-width: 100%;
         padding: 20px 16px;
+        margin-bottom: 20px;
         box-sizing: border-box;
         order: 1;
     }

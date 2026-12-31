@@ -46,7 +46,7 @@ A simple website that helps drivers calculate fuel consumption for a trip.
 - Bugs fixed.
 
 ---
-Happy holidays and safe roads! 🚗⛽
+Happy New Year 2027!!! 🎄☃️❄️🎉🎊
 
 
 ### Version [1.4] (18 September 2026)

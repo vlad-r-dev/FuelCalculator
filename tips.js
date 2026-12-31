@@ -15,12 +15,23 @@ const tips = [
   "На значку пального на панелі приладів, шланг вказує з якої сторони кришка баку."
 ];
 
+const newYearTip = "🎄 З Новим роком! Нехай дороги будуть рівними, а бак повним! 🚗";
+
+function isNewYearSeason() {
+  const d = new Date();
+  return (d.getMonth() === 11 && d.getDate() === 31) || (d.getMonth() === 0 && d.getDate() <= 7);
+}
+
 function showRandomTip() {
   const tipElement = document.getElementById("tip");
-  
+
   if (tipElement) {
     const randomIndex = Math.floor(Math.random() * tips.length);
-    tipElement.textContent = tips[randomIndex];
+    tipElement.textContent = isNewYearSeason() ? newYearTip : tips[randomIndex];
+
+    if (isNewYearSeason() && typeof confetti === "function") {
+      confetti({ particleCount: 120, spread: 80, origin: { y: 0.3 }, disableForReducedMotion: true });
+    }
   } else {
     console.error("Елемент з id 'tip' не знайдено в DOM!");
   }
